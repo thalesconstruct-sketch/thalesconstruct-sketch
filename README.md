@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou Thales Lopes 👋
+# Olá, eu sou Thales Lopes 
 
 ### Desenvolvedor de Software em formação
 
